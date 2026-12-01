@@ -1,3 +1,5 @@
+<img src="screenshots/icon.png" alt="" width="96" align="left">
+
 # FanPilot
 
 **Control de ventiladores para Macs con Apple Silicon, desde la barra de menús.**
@@ -57,8 +59,8 @@ Requisitos: **macOS 13 o posterior** en un Mac con **Apple Silicon**.
 brew install --cask NightSpec/tap/fanpilot
 ```
 
-**Descarga directa:** baja `FanPilot-x.y.zip` de la [última versión](../../releases/latest),
-descomprímelo y arrastra **FanPilot** a *Aplicaciones*.
+**Descarga directa:** baja `FanPilot-x.y.dmg` de la [última versión](../../releases/latest),
+ábrelo y arrastra **FanPilot** a *Aplicaciones*.
 
 ### La primera vez
 
@@ -75,7 +77,9 @@ Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo
 ## Actualizar
 
 `brew upgrade --cask fanpilot`, o descarga la nueva versión. La app **avisa** cuando hay una
-versión nueva y no hace falta volver a aprobar nada.
+versión nueva. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
+sistema, la app te pedirá **volver a permitir FanPilot** en *Ítems de inicio* (desactivarlo y
+activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no está firmada por Apple.
 
 ## Desinstalar
 
@@ -141,12 +145,14 @@ Intel Macs: not supported. Tried it on another Mac? Please report it in [Issues]
 with the model, chip and macOS version.
 
 **Install** (macOS 13+, Apple Silicon): `brew install --cask NightSpec/tap/fanpilot`, or download
-the `.zip` from the [latest release](../../releases/latest) and drag FanPilot to Applications.
+the `.dmg` from the [latest release](../../releases/latest), open it and drag FanPilot to Applications.
 First launch: macOS can't verify the developer, so go to **System Settings → Privacy & Security**
 and click **Open Anyway**. Then press **Turn on** in the panel and allow FanPilot under
 *Login Items → Allow in the Background* (Touch ID or password, once).
 
-**Update:** `brew upgrade --cask fanpilot`; the app tells you when a new version is out.
+**Update:** `brew upgrade --cask fanpilot`; the app tells you when a new version is out. If a
+version changes the system service, the app asks you to allow FanPilot again in *Login Items*
+(turn it off and on) and the release notes say so; this is because the app isn't signed by Apple yet.
 **Uninstall:** in FanPilot, **… → Turn off the helper**, then `brew uninstall --cask fanpilot`
 (or drag the app to the Trash).
 
