@@ -79,7 +79,8 @@ Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo
 ## Actualizar
 
 `brew upgrade --cask fanpilot`, o descarga la nueva versión. La app **avisa** cuando hay una
-versión nueva. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
+versión nueva (una flechita en el icono de la barra de menús y un aviso arriba del panel), y
+puedes instalarla, ocultar el aviso u omitir esa versión. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
 sistema, la app te pedirá **volver a permitir FanPilot** en *Ítems de inicio* (desactivarlo y
 activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no está firmada por Apple.
 
@@ -101,12 +102,19 @@ Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 ## Privacidad
 
 FanPilot **no recoge datos**. Su única conexión a internet es comprobar en este repositorio si
-hay una versión nueva (como mucho una vez al día); no envía nada sobre ti ni sobre tu Mac.
+hay una versión nueva (como mucho una vez al día); no envía nada sobre ti ni sobre tu Mac. Puedes
+desactivarlo en **⋯ → Buscar actualizaciones automáticamente**.
 
 ## Apoyar
 
 Si te resulta útil, puedes [invitarme a un café en Ko-fi](https://ko-fi.com/francocores) ♥
 Cada aporte acerca la versión firmada y notarizada.
+
+## Más de NightSpec
+
+FanPilot es de **NightSpec**. Web: [nightspec.dev](https://nightspec.dev) · más apps:
+[github.com/NightSpec](https://github.com/NightSpec). Los dos enlaces están también en el menú
+**⋯** de la app.
 
 ## Condiciones de uso
 

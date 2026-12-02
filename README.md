@@ -79,7 +79,8 @@ Until you turn it on, macOS keeps controlling the fans and FanPilot only shows d
 ## Update
 
 `brew upgrade --cask fanpilot`, or download the new version. The app **tells you** when a new
-version is out. Usually there's nothing else to do; if a version changes the system service, the
+version is out (a small arrow on the menu bar icon and a notice at the top of the panel), and you
+can install it, hide the notice, or skip that version. Usually there's nothing else to do; if a version changes the system service, the
 app asks you to **allow FanPilot again** in *Login Items* (turn it off and on), and that
 version's release notes say so. This happens because the app isn't signed by Apple yet.
 
@@ -101,12 +102,18 @@ to help make that happen, see [Support](#support).
 ## Privacy
 
 FanPilot **collects no data**. Its only internet connection is checking this repository for a
-new version (at most once a day); it sends nothing about you or your Mac.
+new version (at most once a day); it sends nothing about you or your Mac. You can turn this off
+in **⋯ → Check for updates automatically**.
 
 ## Support
 
 If you find it useful, you can [buy me a coffee on Ko-fi](https://ko-fi.com/francocores) ♥
 Every contribution brings the signed and notarized version closer.
+
+## More from NightSpec
+
+FanPilot is made by **NightSpec**. Website: [nightspec.dev](https://nightspec.dev) · more apps:
+[github.com/NightSpec](https://github.com/NightSpec). Both are also in the app's **⋯** menu.
 
 ## Terms of use
 
