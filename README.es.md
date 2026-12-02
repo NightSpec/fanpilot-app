@@ -86,7 +86,7 @@ activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no est
 
 ## Desinstalar
 
-1. En FanPilot: **⋯ → Desactivar el helper** (macOS recupera el control de los ventiladores).
+1. En FanPilot: **Control de ventiladores → Desactivar…** (abajo del panel) (macOS recupera el control de los ventiladores).
 2. `brew uninstall --cask fanpilot`, o arrastra FanPilot a la Papelera.
 
 ## Por qué macOS avisa al abrirla
@@ -103,7 +103,7 @@ Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 
 FanPilot **no recoge datos**. Su única conexión a internet es comprobar en este repositorio si
 hay una versión nueva (como mucho una vez al día); no envía nada sobre ti ni sobre tu Mac. Puedes
-desactivarlo en **⋯ → Buscar actualizaciones automáticamente**.
+desactivarlo abajo del panel (**Buscar actualizaciones automáticamente**).
 
 ## Apoyar
 
@@ -113,8 +113,8 @@ Cada aporte acerca la versión firmada y notarizada.
 ## Más de NightSpec
 
 FanPilot es de **NightSpec**. Web: [nightspec.dev](https://nightspec.dev) · más apps:
-[github.com/NightSpec](https://github.com/NightSpec). Los dos enlaces están también en el menú
-**⋯** de la app.
+[github.com/NightSpec](https://github.com/NightSpec). Los dos enlaces están también abajo del
+panel.
 
 ## Condiciones de uso
 

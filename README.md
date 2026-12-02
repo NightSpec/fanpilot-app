@@ -86,7 +86,7 @@ version's release notes say so. This happens because the app isn't signed by App
 
 ## Uninstall
 
-1. In FanPilot: **⋯ → Turn off the helper** (macOS takes back control of the fans).
+1. In FanPilot: **Fan control → Turn off…** (at the bottom of the panel) (macOS takes back control of the fans).
 2. `brew uninstall --cask fanpilot`, or drag FanPilot to the Trash.
 
 ## Why macOS warns on first launch
@@ -103,7 +103,7 @@ to help make that happen, see [Support](#support).
 
 FanPilot **collects no data**. Its only internet connection is checking this repository for a
 new version (at most once a day); it sends nothing about you or your Mac. You can turn this off
-in **⋯ → Check for updates automatically**.
+at the bottom of the panel (**Check for updates automatically**).
 
 ## Support
 
@@ -113,7 +113,7 @@ Every contribution brings the signed and notarized version closer.
 ## More from NightSpec
 
 FanPilot is made by **NightSpec**. Website: [nightspec.dev](https://nightspec.dev) · more apps:
-[github.com/NightSpec](https://github.com/NightSpec). Both are also in the app's **⋯** menu.
+[github.com/NightSpec](https://github.com/NightSpec). Both are also at the bottom of the panel.
 
 ## Terms of use
 
