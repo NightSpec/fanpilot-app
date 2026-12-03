@@ -94,6 +94,12 @@ Until you turn it on, macOS keeps controlling the fans and FanPilot only shows d
 
 ## Update
 
+**From version 0.6.0 FanPilot updates itself.** When a new version is out it downloads it, checks
+that it is signed by us (anything else is refused), replaces the app and reopens it in a few
+seconds; fans go back to Auto. Turn off **Install them automatically** at the bottom of the panel
+to do it with the **Install and restart** button instead. Versions up to 0.5.2 need one update
+by hand, in one of these ways.
+
 With Homebrew:
 
 ```bash
@@ -106,9 +112,9 @@ trusted (installing with the full name only trusts it for that one command). Or 
 `.dmg` and drag FanPilot to *Applications* again.
 
 The app **tells you** when a new version is out (it checks when it opens and every 15 minutes; a
-small arrow on the menu bar icon and a notice at the top of the panel). The notice shows both
-ways, the Homebrew command (with a Copy button) and the download, and you can also hide it or
-skip that version. Nothing is downloaded or installed by itself. Usually there's nothing else to do; if a version changes the system service, the
+small arrow on the menu bar icon and a notice at the top of the panel). The notice installs it,
+or if that can't be done shows the Homebrew command (with a Copy button) and the download, and
+you can also hide it or skip that version. Usually there's nothing else to do; if a version changes the system service, the
 app asks you to **allow FanPilot again** in *Login Items* (turn it off and on), and that
 version's release notes say so. This happens because the app isn't signed by Apple yet.
 
@@ -133,7 +139,8 @@ If you'd like to help make that happen, see [Support](#support).
 
 FanPilot **collects no usage data**. It connects to the internet for two things only:
 
-- **Checking this repository for a new version** (when the app opens and every 15 minutes). It sends nothing about you
+- **Checking this repository for a new version** (when the app opens and every 15 minutes) and,
+  when there is one, downloading it from this repository's release. It sends nothing about you
   or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**).
 - **Error reports, only if you agree** (from version 0.5.0). FanPilot asks once; off by
   default, and you can change it anytime with **Send error reports** at the bottom of the panel.

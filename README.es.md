@@ -94,6 +94,12 @@ Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo
 
 ## Actualizar
 
+**Desde la versión 0.6.0 FanPilot se actualiza sola.** Cuando sale una versión nueva la descarga,
+comprueba que está firmada por nosotros (si no, la rechaza), sustituye la app y la vuelve a abrir
+en unos segundos; los ventiladores vuelven a Auto. Si desactivas **Instalarlas automáticamente**
+abajo del panel, lo haces tú con el botón **Instalar y reiniciar**. Las versiones hasta la 0.5.2
+necesitan una actualización a mano, de una de estas formas.
+
 Con Homebrew:
 
 ```bash
@@ -106,9 +112,9 @@ confías (instalar con el nombre completo solo confía para ese comando). O desc
 `.dmg` y vuelve a arrastrar FanPilot a *Aplicaciones*.
 
 La app **avisa** cuando hay una versión nueva (lo mira al abrirse y cada 15 minutos; una flechita
-en el icono de la barra de menús y un aviso arriba del panel). El aviso muestra las dos formas,
-el comando de Homebrew (con botón Copiar) y la descarga, y también puedes ocultarlo u omitir esa
-versión. No se descarga ni se instala nada solo. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
+en el icono de la barra de menús y un aviso arriba del panel). El aviso la instala o, si no se
+puede, muestra el comando de Homebrew (con botón Copiar) y la descarga, y también puedes ocultarlo
+u omitir esa versión. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
 sistema, la app te pedirá **volver a permitir FanPilot** en *Ítems de inicio* (desactivarlo y
 activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no está firmada por Apple.
 
@@ -133,8 +139,8 @@ nuevas mejoras. Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 
 FanPilot **no recoge datos de uso**. Solo se conecta a internet para dos cosas:
 
-- **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos). No
-  envía nada sobre ti ni sobre tu Mac. Puedes desactivarlo abajo del panel (**Buscar
+- **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos) y,
+  si la hay, descargarla de la versión publicada aquí. No envía nada sobre ti ni sobre tu Mac. Puedes desactivarlo abajo del panel (**Buscar
   actualizaciones automáticamente**).
 - **Informes de errores, solo si aceptas** (desde la versión 0.5.0). FanPilot te lo pregunta
   una vez; viene desactivado y puedes cambiarlo cuando quieras con **Enviar informes de
