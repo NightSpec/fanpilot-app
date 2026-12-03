@@ -46,7 +46,7 @@ FanPilot is built so that, if anything goes wrong, **macOS takes back control**:
 | Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Tested: full control |
 | Other Apple Silicon Macs (M1–M5) | — | 13 or later | ⚠️ Untested |
 | Fanless Macs (MacBook Air) | — | — | ℹ️ Read-only (nothing to control) |
-| Intel Macs | — | 13 or later | 🧪 [Beta](../../releases/tag/v0.5.0-beta.1): looking for testers |
+| Intel Macs | — | 13 or later | 🧪 [Beta](../../releases/tag/v0.5.0-beta.2): looking for testers |
 
 On untested Macs it may work, stay read-only, or report an error (and then return to Auto).
 **Tried it on another Mac?** Please tell us in [Issues](../../issues) with the model, chip and
@@ -54,12 +54,13 @@ macOS version, and I'll add it to the table.
 
 > [!NOTE]
 > **Intel support is in beta.** Have an Intel Mac? Try
-> [FanPilot 0.5.0 beta 1](../../releases/tag/v0.5.0-beta.1) and tell us how it works in
-> [Issues](../../issues). FanPilot keeps improving with every version.
+> [FanPilot 0.5.0 beta 2](../../releases/tag/v0.5.0-beta.2) and tell us how it works in
+> [Issues](../../issues). With Homebrew: `brew install --cask NightSpec/tap/fanpilot@beta`.
+> FanPilot keeps improving with every version.
 
 ## Install
 
-Requirements: **macOS 13 or later** on an **Apple Silicon** Mac (Intel: [beta](../../releases/tag/v0.5.0-beta.1)).
+Requirements: **macOS 13 or later** on an **Apple Silicon** Mac (Intel: [beta](../../releases/tag/v0.5.0-beta.2)).
 
 **With Homebrew (recommended)**
 
@@ -74,9 +75,13 @@ open it and drag **FanPilot** to *Applications*.
 
 1. **Open it.** macOS will say it can't verify the developer (see
    [why](#why-macos-warns-on-first-launch)). Go to **System Settings → Privacy & Security** and
-   click **Open Anyway**.
+   click **Open Anyway**, near the bottom (Homebrew prints this too). Shortcut to that screen:
+   `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
+
+   ![Privacy & Security: Open Anyway](screenshots/open-anyway-en.png)
 2. **Press "Turn on"** in the panel and allow FanPilot under *Login Items → Allow in the
-   Background* (Touch ID or password, **only once**).
+   Background* (Touch ID or password, **only once**). FanPilot opens that screen for you and
+   shows a small step-by-step guide beside it, which closes by itself once it's allowed.
 
 Until you turn it on, macOS keeps controlling the fans and FanPilot only shows data.
 

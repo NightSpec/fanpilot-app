@@ -46,7 +46,7 @@ FanPilot está pensado para que, si algo va mal, **macOS recupere el control**:
 | Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Probado: control completo |
 | Otros Macs con Apple Silicon (M1–M5) | — | 13 o posterior | ⚠️ Sin probar |
 | Macs sin ventilador (MacBook Air) | — | — | ℹ️ Solo lectura (no hay nada que controlar) |
-| Macs con Intel | — | 13 o posterior | 🧪 [Beta](../../releases/tag/v0.5.0-beta.1): buscamos quien la pruebe |
+| Macs con Intel | — | 13 o posterior | 🧪 [Beta](../../releases/tag/v0.5.0-beta.2): buscamos quien la pruebe |
 
 En Macs sin probar puede funcionar, quedarse en solo lectura o devolver un error (en ese caso
 vuelve a Auto). **¿La has probado en otro Mac?** Cuéntalo en [Issues](../../issues) con el
@@ -54,12 +54,13 @@ modelo, el chip y la versión de macOS, y lo añado a la tabla.
 
 > [!NOTE]
 > **La compatibilidad con Intel está en beta.** ¿Tienes un Mac con Intel? Prueba
-> [FanPilot 0.5.0 beta 1](../../releases/tag/v0.5.0-beta.1) y cuéntanos cómo te va en
-> [Issues](../../issues). FanPilot sigue mejorando con cada versión.
+> [FanPilot 0.5.0 beta 2](../../releases/tag/v0.5.0-beta.2) y cuéntanos cómo te va en
+> [Issues](../../issues). Con Homebrew: `brew install --cask NightSpec/tap/fanpilot@beta`.
+> FanPilot sigue mejorando con cada versión.
 
 ## Instalar
 
-Requisitos: **macOS 13 o posterior** en un Mac con **Apple Silicon** (Intel: [beta](../../releases/tag/v0.5.0-beta.1)).
+Requisitos: **macOS 13 o posterior** en un Mac con **Apple Silicon** (Intel: [beta](../../releases/tag/v0.5.0-beta.2)).
 
 **Con Homebrew (recomendado)**
 
@@ -74,9 +75,13 @@ brew install --cask NightSpec/tap/fanpilot
 
 1. **Ábrela.** macOS dirá que no puede verificar al desarrollador (ver
    [por qué](#por-qué-macos-avisa-al-abrirla)). Ve a **Ajustes del Sistema → Privacidad y
-   seguridad** y pulsa **Abrir igualmente**.
+   seguridad** y pulsa **Abrir igualmente**, hacia el final (Homebrew también lo indica). Atajo a
+   esa pantalla: `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
+
+   ![Privacidad y seguridad: Abrir igualmente](screenshots/open-anyway-es.png)
 2. **Pulsa «Activar»** en el panel y aprueba FanPilot en *Ítems de inicio → Permitir en segundo
-   plano* (Touch ID o contraseña, **una sola vez**).
+   plano* (Touch ID o contraseña, **una sola vez**). FanPilot te abre esa pantalla y muestra a su
+   lado una pequeña guía paso a paso, que se cierra sola cuando ya está aprobado.
 
 Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo muestra datos.
 
