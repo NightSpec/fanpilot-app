@@ -94,9 +94,21 @@ Until you turn it on, macOS keeps controlling the fans and FanPilot only shows d
 
 ## Update
 
-`brew upgrade --cask fanpilot`, or download the new version. The app **tells you** when a new
-version is out (a small arrow on the menu bar icon and a notice at the top of the panel), and you
-can install it, hide the notice, or skip that version. Usually there's nothing else to do; if a version changes the system service, the
+With Homebrew:
+
+```bash
+brew trust nightspec/tap
+brew upgrade --cask fanpilot
+```
+
+`brew trust` is needed once per Mac: Homebrew 7 doesn't update apps from taps you haven't
+trusted (installing with the full name only trusts it for that one command). Or download the new
+`.dmg` and drag FanPilot to *Applications* again.
+
+The app **tells you** when a new version is out (it checks when it opens and every 15 minutes; a
+small arrow on the menu bar icon and a notice at the top of the panel). The notice shows both
+ways, the Homebrew command (with a Copy button) and the download, and you can also hide it or
+skip that version. Nothing is downloaded or installed by itself. Usually there's nothing else to do; if a version changes the system service, the
 app asks you to **allow FanPilot again** in *Login Items* (turn it off and on), and that
 version's release notes say so. This happens because the app isn't signed by Apple yet.
 
@@ -121,7 +133,7 @@ If you'd like to help make that happen, see [Support](#support).
 
 FanPilot **collects no usage data**. It connects to the internet for two things only:
 
-- **Checking this repository for a new version** (at most once a day). It sends nothing about you
+- **Checking this repository for a new version** (when the app opens and every 15 minutes). It sends nothing about you
   or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**).
 - **Error reports, only if you agree** (from version 0.5.0). FanPilot asks once; off by
   default, and you can change it anytime with **Send error reports** at the bottom of the panel.

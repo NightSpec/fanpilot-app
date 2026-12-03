@@ -94,9 +94,21 @@ Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo
 
 ## Actualizar
 
-`brew upgrade --cask fanpilot`, o descarga la nueva versión. La app **avisa** cuando hay una
-versión nueva (una flechita en el icono de la barra de menús y un aviso arriba del panel), y
-puedes instalarla, ocultar el aviso u omitir esa versión. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
+Con Homebrew:
+
+```bash
+brew trust nightspec/tap
+brew upgrade --cask fanpilot
+```
+
+`brew trust` hace falta una vez en cada Mac: Homebrew 7 no actualiza apps de taps en los que no
+confías (instalar con el nombre completo solo confía para ese comando). O descarga el nuevo
+`.dmg` y vuelve a arrastrar FanPilot a *Aplicaciones*.
+
+La app **avisa** cuando hay una versión nueva (lo mira al abrirse y cada 15 minutos; una flechita
+en el icono de la barra de menús y un aviso arriba del panel). El aviso muestra las dos formas,
+el comando de Homebrew (con botón Copiar) y la descarga, y también puedes ocultarlo u omitir esa
+versión. No se descarga ni se instala nada solo. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
 sistema, la app te pedirá **volver a permitir FanPilot** en *Ítems de inicio* (desactivarlo y
 activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no está firmada por Apple.
 
@@ -121,7 +133,7 @@ nuevas mejoras. Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 
 FanPilot **no recoge datos de uso**. Solo se conecta a internet para dos cosas:
 
-- **Comprobar en este repositorio si hay una versión nueva** (como mucho una vez al día). No
+- **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos). No
   envía nada sobre ti ni sobre tu Mac. Puedes desactivarlo abajo del panel (**Buscar
   actualizaciones automáticamente**).
 - **Informes de errores, solo si aceptas** (desde la versión 0.5.0). FanPilot te lo pregunta
