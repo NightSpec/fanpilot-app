@@ -111,6 +111,11 @@ brew upgrade --cask fanpilot
 confías (instalar con el nombre completo solo confía para ese comando). O descarga el nuevo
 `.dmg` y vuelve a arrastrar FanPilot a *Aplicaciones*.
 
+Si Homebrew sigue instalando una versión vieja (`brew info --cask nightspec/tap/fanpilot` muestra
+una anterior a la última publicada), su copia del tap está desactualizada: ejecuta `brew trust
+nightspec/tap && brew update`. Ten instalado solo uno de `fanpilot` y `fanpilot@beta`: los dos
+instalan la misma app.
+
 La app **avisa** cuando hay una versión nueva (lo mira al abrirse y cada 15 minutos; una flechita
 en el icono de la barra de menús y un aviso arriba del panel). El aviso la instala o, si no se
 puede, muestra el comando de Homebrew (con botón Copiar) y la descarga, y también puedes ocultarlo
