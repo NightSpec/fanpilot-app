@@ -119,9 +119,30 @@ If you'd like to help make that happen, see [Support](#support).
 
 ## Privacy
 
-FanPilot **collects no data**. Its only internet connection is checking this repository for a
-new version (at most once a day); it sends nothing about you or your Mac. You can turn this off
-at the bottom of the panel (**Check for updates automatically**).
+FanPilot **collects no usage data**. It connects to the internet for two things only:
+
+- **Checking this repository for a new version** (at most once a day). It sends nothing about you
+  or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**).
+- **Error reports, only if you agree** (from version 0.5.0). FanPilot asks once; off by
+  default, and you can change it anytime with **Send error reports** at the bottom of the panel.
+
+### Error reports and Sentry
+
+We use [Sentry](https://sentry.io), a service for finding bugs, to learn when FanPilot fails on
+someone's Mac and fix it. Reports are stored on Sentry's servers in the EU and only we can see
+them. They hold **bug data only**, nothing about you:
+
+| Sent | Never sent |
+|---|---|
+| What failed: a crash (its report, with your user folder removed), a fan control error, a lost temperature reading, the overheat guard, a helper that stops answering | Your name, email or user name |
+| FanPilot and macOS versions, and how FanPilot was installed (Homebrew or disk image) | Your IP address or location (Sentry is set not to store them) |
+| Mac model and chip (e.g. `Mac14,13`, M2 Max) and the app language | Serial number or any ID for your Mac or for you |
+| | Your files, other apps or anything you do on your Mac |
+
+No usage statistics and no tracking: if nothing fails, nothing is sent. At most 20 reports a
+day, and the same problem once a day.
+
+The part that drives the fans never connects to the internet.
 
 ## Support
 
