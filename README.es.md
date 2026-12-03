@@ -21,8 +21,9 @@ Gratis, sin anuncios ni suscripciones.
 - Modos **Auto** (macOS decide), **Fijo**, **Curva** (velocidad según la temperatura) y **Máximo**.
 - Temperaturas de CPU y GPU, velocidad de cada ventilador e **historial** de hasta 30 días.
 - **Icono en la barra de menús** que es a la vez un medidor: cada aspa es un 25 % de la
-  velocidad, y al máximo se vuelve naranja.
+  velocidad, y al máximo se vuelve ámbar.
 - Español e inglés, modo claro y oscuro, abrir al iniciar sesión.
+- Funciona con **VoiceOver** y con el teclado.
 
 <img src="screenshots/menubar-meter.png" alt="Icono de la barra de menús según la velocidad" height="260">
 
@@ -86,7 +87,8 @@ activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no est
 
 ## Desinstalar
 
-1. En FanPilot: **Control de ventiladores → Desactivar…** (abajo del panel) (macOS recupera el control de los ventiladores).
+1. En FanPilot, desactiva **Control de ventiladores** abajo del panel (macOS recupera el control de
+   los ventiladores).
 2. `brew uninstall --cask fanpilot`, o arrastra FanPilot a la Papelera.
 
 ## Por qué macOS avisa al abrirla

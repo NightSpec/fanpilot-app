@@ -20,8 +20,9 @@ Free, no ads, no subscriptions.
 - **Auto** (macOS decides), **Fixed**, **Curve** (speed follows temperature) and **Max** modes.
 - CPU and GPU temperatures, each fan's speed, and up to 30 days of **history**.
 - A **menu bar icon** that is also a meter: each blade is 25 % of the speed range, and it turns
-  orange at maximum.
+  amber at maximum.
 - English and Spanish, light and dark mode, open at login.
+- Works with **VoiceOver** and the keyboard.
 
 <img src="screenshots/menubar-meter.png" alt="Menu bar icon at each speed level" height="260">
 
@@ -86,7 +87,8 @@ version's release notes say so. This happens because the app isn't signed by App
 
 ## Uninstall
 
-1. In FanPilot: **Fan control → Turn off…** (at the bottom of the panel) (macOS takes back control of the fans).
+1. In FanPilot, switch off **Fan control** at the bottom of the panel (macOS takes back control of
+   the fans).
 2. `brew uninstall --cask fanpilot`, or drag FanPilot to the Trash.
 
 ## Why macOS warns on first launch
