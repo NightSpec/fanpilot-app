@@ -144,6 +144,14 @@ Sentry en la UE y solo los vemos nosotros. Contienen **solo datos del error**, n
 Sin estadísticas de uso ni seguimiento: si nada falla, no se envía nada. Como mucho 20
 informes al día, y el mismo problema una vez al día.
 
+### Reportar un problema
+
+¿Algo no funciona? Pulsa **Reportar un problema** abajo del panel y cuéntanos qué ha pasado. Nos
+llega a través de Sentry con los mismos datos del Mac que un informe de errores, y tu correo solo
+si lo escribes (para poder responderte). No necesitas cuenta de GitHub ni tener activados los
+informes de errores: solo se envía cuando pulsas **Enviar**. Si prefieres un aviso público,
+**Abrir en GitHub** te deja rellenada una nueva [incidencia](https://github.com/NightSpec/fanpilot-app/issues).
+
 La parte que controla los ventiladores nunca se conecta a internet.
 
 ## Apoyar

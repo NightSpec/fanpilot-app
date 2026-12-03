@@ -142,6 +142,14 @@ them. They hold **bug data only**, nothing about you:
 No usage statistics and no tracking: if nothing fails, nothing is sent. At most 20 reports a
 day, and the same problem once a day.
 
+### Report a problem
+
+Something not working? Press **Report a problem** at the bottom of the panel and tell us what
+happened. It reaches us through Sentry with the same Mac details as an error report, plus your
+email only if you write it (so we can reply). No GitHub account needed, and it doesn't depend on
+the error reports switch: it's sent only when you press **Send**. If you prefer a public report,
+**Open on GitHub** fills in a new [issue](https://github.com/NightSpec/fanpilot-app/issues) for you.
+
 The part that drives the fans never connects to the internet.
 
 ## Support
