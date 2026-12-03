@@ -46,19 +46,20 @@ FanPilot is built so that, if anything goes wrong, **macOS takes back control**:
 | Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Tested: full control |
 | Other Apple Silicon Macs (M1–M5) | — | 13 or later | ⚠️ Untested |
 | Fanless Macs (MacBook Air) | — | — | ℹ️ Read-only (nothing to control) |
-| Intel Macs | — | — | 🚧 Coming soon |
+| Intel Macs | — | 13 or later | 🧪 [Beta](../../releases/tag/v0.5.0-beta.1): looking for testers |
 
 On untested Macs it may work, stay read-only, or report an error (and then return to Auto).
 **Tried it on another Mac?** Please tell us in [Issues](../../issues) with the model, chip and
 macOS version, and I'll add it to the table.
 
 > [!NOTE]
-> **Intel support is on the way.** We're working on compatibility with Intel Macs and testing it
-> on real hardware before releasing it. FanPilot keeps improving with every version.
+> **Intel support is in beta.** Have an Intel Mac? Try
+> [FanPilot 0.5.0 beta 1](../../releases/tag/v0.5.0-beta.1) and tell us how it works in
+> [Issues](../../issues). FanPilot keeps improving with every version.
 
 ## Install
 
-Requirements: **macOS 13 or later** on an **Apple Silicon** Mac (Intel support coming soon).
+Requirements: **macOS 13 or later** on an **Apple Silicon** Mac (Intel: [beta](../../releases/tag/v0.5.0-beta.1)).
 
 **With Homebrew (recommended)**
 
