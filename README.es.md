@@ -80,6 +80,11 @@ brew install --cask NightSpec/tap/fanpilot
 
 Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo muestra datos.
 
+> [!NOTE]
+> **Este aviso desaparecerá.** En el futuro FanPilot pasará a una licencia oficial de Apple
+> Developer, firmada y notarizada por Apple. Ahora mismo el proyecto no tiene el apoyo suficiente
+> para costearla ([más](#por-qué-macos-avisa-al-abrirla)).
+
 ![Activar el control de ventiladores](screenshots/activate-es.png)
 
 ## Actualizar
@@ -102,9 +107,10 @@ FanPilot es un proyecto personal y gratuito. Por ahora está firmado con un cert
 **no está notarizado por Apple**, porque eso requiere la cuenta de pago de Apple Developer.
 Por eso macOS pide «Abrir igualmente» la primera vez.
 
-**El plan:** a medida que el proyecto reciba apoyo, pasaré a una **cuenta oficial de Apple
-Developer** para firmar y notarizar la app (sin avisos al abrirla) y seguir mejorándola.
-Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
+**El plan:** en el futuro cambiaremos a una **licencia oficial de Apple Developer** para firmar y
+notarizar la app, de modo que se abra sin avisos. Ahora mismo FanPilot no tiene el apoyo
+suficiente para pagarla; a medida que crezca, será lo primero a lo que se destine, junto con
+nuevas mejoras. Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 
 ## Privacidad
 

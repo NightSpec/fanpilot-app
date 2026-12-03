@@ -79,6 +79,11 @@ open it and drag **FanPilot** to *Applications*.
 
 Until you turn it on, macOS keeps controlling the fans and FanPilot only shows data.
 
+> [!NOTE]
+> **This warning will go away.** In the future FanPilot will move to an official Apple Developer
+> license, signed and notarized by Apple. Right now the project doesn't have enough support to
+> cover it ([more](#why-macos-warns-on-first-launch)).
+
 ![Turn on fan control](screenshots/activate-en.png)
 
 ## Update
@@ -101,9 +106,10 @@ FanPilot is a free personal project. For now it is signed with its own certifica
 notarized by Apple**, because that needs a paid Apple Developer account. That's why macOS asks
 you to click "Open Anyway" the first time.
 
-**The plan:** as the project gets support, I'll move to an **official Apple Developer account**
-to sign and notarize the app (no warnings when opening it) and keep improving it. If you'd like
-to help make that happen, see [Support](#support).
+**The plan:** in the future we'll switch to an **official Apple Developer license** to sign and
+notarize the app, so it opens without warnings. Right now FanPilot doesn't have enough support to
+pay for it; as support grows, that's the first thing it will go to, along with new improvements.
+If you'd like to help make that happen, see [Support](#support).
 
 ## Privacy
 
