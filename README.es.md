@@ -143,11 +143,15 @@ nuevas mejoras. Si quieres ayudar a que eso pase, mira [Apoyar](#apoyar).
 
 ## Privacidad
 
-FanPilot **no recoge datos de uso**. Solo se conecta a internet para dos cosas:
+FanPilot **no recoge datos de uso**. Solo se conecta a internet para esto:
 
 - **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos) y,
   si la hay, descargarla de la versión publicada aquí. No envía nada sobre ti ni sobre tu Mac. Puedes desactivarlo abajo del panel (**Buscar
   actualizaciones automáticamente**).
+- **Leer la lista de versiones retiradas** (`blocked-versions.json` en este repositorio) al abrir
+  la app y al abrir el panel, aunque desactives la búsqueda de actualizaciones (desde la versión
+  0.6.4). Si tu versión tiene un fallo grave y se ha retirado, FanPilot se detiene, devuelve los
+  ventiladores a macOS y solo ofrece actualizar. No envía nada sobre ti ni sobre tu Mac.
 - **Informes de errores, solo si aceptas** (desde la versión 0.5.0). FanPilot te lo pregunta
   una vez; viene desactivado y puedes cambiarlo cuando quieras con **Enviar informes de
   errores** abajo del panel.

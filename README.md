@@ -143,11 +143,15 @@ If you'd like to help make that happen, see [Support](#support).
 
 ## Privacy
 
-FanPilot **collects no usage data**. It connects to the internet for two things only:
+FanPilot **collects no usage data**. It connects to the internet for these things only:
 
 - **Checking this repository for a new version** (when the app opens and every 15 minutes) and,
   when there is one, downloading it from this repository's release. It sends nothing about you
   or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**).
+- **Reading the list of withdrawn versions** (`blocked-versions.json` in this repository) when the
+  app opens and when you open the panel, even with update checks off (from version 0.6.4). If
+  your version has a serious bug and was withdrawn, FanPilot stops, hands the fans back to macOS
+  and only offers the update. It sends nothing about you or your Mac.
 - **Error reports, only if you agree** (from version 0.5.0). FanPilot asks once; off by
   default, and you can change it anytime with **Send error reports** at the bottom of the panel.
 
