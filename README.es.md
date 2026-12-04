@@ -119,7 +119,8 @@ instalan la misma app.
 La app **avisa** cuando hay una versión nueva (lo mira al abrirse y cada 15 minutos; una flechita
 en el icono de la barra de menús y un aviso arriba del panel). El aviso la instala o, si no se
 puede, muestra el comando de Homebrew (con botón Copiar) y la descarga, y también puedes ocultarlo
-u omitir esa versión. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
+u omitir esa versión. Después de actualizarse, una marca ✓ en el icono de la barra de menús y una
+línea «Actualizado a» arriba del panel te lo indican. Normalmente no hay que hacer nada más; si una versión cambia el servicio del
 sistema, la app te pedirá **volver a permitir FanPilot** en *Ítems de inicio* (desactivarlo y
 activarlo) y las notas de esa versión lo dirán. Pasa porque la app aún no está firmada por Apple.
 

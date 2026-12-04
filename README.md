@@ -119,7 +119,8 @@ install the same app.
 The app **tells you** when a new version is out (it checks when it opens and every 15 minutes; a
 small arrow on the menu bar icon and a notice at the top of the panel). The notice installs it,
 or if that can't be done shows the Homebrew command (with a Copy button) and the download, and
-you can also hide it or skip that version. Usually there's nothing else to do; if a version changes the system service, the
+you can also hide it or skip that version. After an update, a check mark on the menu bar icon and
+an "Updated to" line at the top of the panel tell you it happened. Usually there's nothing else to do; if a version changes the system service, the
 app asks you to **allow FanPilot again** in *Login Items* (turn it off and on), and that
 version's release notes say so. This happens because the app isn't signed by Apple yet.
 
