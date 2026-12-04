@@ -167,12 +167,12 @@ them. They hold **bug data only**, nothing about you:
 
 | Sent | Never sent |
 |---|---|
-| What failed: a crash (its report, with your user folder removed), a fan control error, a lost temperature reading, the overheat guard, a helper that stops answering | Your name, email or user name |
+| What failed: a crash (its report, with your user folder removed), a fan control error, a lost temperature reading, the overheat guard, a helper that stops answering. And **once per Mac**, that FanPilot works there (the helper answers, and on Macs with fans, that they follow manual mode) | Your name, email or user name |
 | FanPilot and macOS versions, and how FanPilot was installed (Homebrew or disk image) | Your IP address or location (Sentry is set not to store them) |
 | Mac model and chip (e.g. `Mac14,13`, M2 Max) and the app language | Serial number or any ID for your Mac or for you |
 | | Your files, other apps or anything you do on your Mac |
 
-No usage statistics and no tracking: if nothing fails, nothing is sent. At most 20 reports a
+No usage statistics and no tracking: apart from that one "works on this Mac" note (from version 0.6.7), if nothing fails, nothing is sent. At most 20 reports a
 day, and the same problem once a day.
 
 ### Report a problem

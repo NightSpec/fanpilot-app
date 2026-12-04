@@ -167,12 +167,12 @@ Sentry en la UE y solo los vemos nosotros. Contienen **solo datos del error**, n
 
 | Se envía | Nunca se envía |
 |---|---|
-| Qué falló: un cierre inesperado (su informe, sin tu carpeta de usuario), un error al controlar los ventiladores, una lectura de temperatura perdida, la protección por temperatura, un helper que deja de responder | Tu nombre, tu correo ni tu nombre de usuario |
+| Qué falló: un cierre inesperado (su informe, sin tu carpeta de usuario), un error al controlar los ventiladores, una lectura de temperatura perdida, la protección por temperatura, un helper que deja de responder. Y **una sola vez por Mac**, que FanPilot funciona en él (el helper responde y, en Macs con ventiladores, que siguen el modo manual) | Tu nombre, tu correo ni tu nombre de usuario |
 | Las versiones de FanPilot y de macOS, y cómo se instaló FanPilot (Homebrew o imagen de disco) | Tu dirección IP ni tu ubicación (Sentry está configurado para no guardarlas) |
 | El modelo de Mac y su chip (p. ej. `Mac14,13`, M2 Max) y el idioma de la app | El número de serie ni ningún identificador de tu Mac o tuyo |
 | | Tus archivos, otras apps ni nada de lo que haces en el Mac |
 
-Sin estadísticas de uso ni seguimiento: si nada falla, no se envía nada. Como mucho 20
+Sin estadísticas de uso ni seguimiento: aparte de ese único aviso de «funciona en este Mac» (desde la versión 0.6.7), si nada falla, no se envía nada. Como mucho 20
 informes al día, y el mismo problema una vez al día.
 
 ### Reportar un problema
