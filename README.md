@@ -44,6 +44,7 @@ FanPilot is built so that, if anything goes wrong, **macOS takes back control**:
 | Mac | Chip | macOS | Status |
 |---|---|---|---|
 | Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Tested: full control |
+| MacBook Pro 16" (2021) · `MacBookPro18,2` | M1 Max | 26.7 | ✅ Tested: full control |
 | MacBook Pro 15" (2018) · `MacBookPro15,1` | Intel Core i7 (6 cores) | 15.6 | ✅ Tested (Intel beta): readings, history and both fans |
 | MacBook Air 15" (M4, 2025) · `Mac16,13` | M4 | 26.6 | ✅ Tested: read-only, no fans (temperatures and history) |
 | Other Apple Silicon Macs (M1–M5) | — | 13 or later | ⚠️ Untested |
