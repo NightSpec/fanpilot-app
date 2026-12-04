@@ -147,7 +147,8 @@ FanPilot **collects no usage data**. It connects to the internet for these thing
 
 - **Checking this repository for a new version** (when the app opens and every 15 minutes) and,
   when there is one, downloading it from this repository's release. It sends nothing about you
-  or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**).
+  or your Mac. You can turn it off at the bottom of the panel (**Check for updates automatically**), and
+  check by hand anytime with **Check now** next to the version.
 - **Reading the list of withdrawn versions** (`blocked-versions.json` in this repository) when the
   app opens and when you open the panel, even with update checks off (from version 0.6.4). If
   your version has a serious bug and was withdrawn, FanPilot stops, hands the fans back to macOS

@@ -147,7 +147,7 @@ FanPilot **no recoge datos de uso**. Solo se conecta a internet para esto:
 
 - **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos) y,
   si la hay, descargarla de la versión publicada aquí. No envía nada sobre ti ni sobre tu Mac. Puedes desactivarlo abajo del panel (**Buscar
-  actualizaciones automáticamente**).
+  actualizaciones automáticamente**) y buscar a mano cuando quieras con **Buscar ahora**, junto a la versión.
 - **Leer la lista de versiones retiradas** (`blocked-versions.json` en este repositorio) al abrir
   la app y al abrir el panel, aunque desactives la búsqueda de actualizaciones (desde la versión
   0.6.4). Si tu versión tiene un fallo grave y se ha retirado, FanPilot se detiene, devuelve los
