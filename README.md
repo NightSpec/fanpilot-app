@@ -9,6 +9,40 @@ Free, no ads, no subscriptions.
 
 ![FanPilot in dark and light mode](screenshots/panel-en.png)
 
+## Install
+
+Requirements: **macOS 13 or later** on an **Apple Silicon** Mac, or an Intel Mac (beta).
+
+**With Homebrew (recommended)**
+
+```bash
+brew install --cask NightSpec/tap/fanpilot
+```
+
+**Direct download:** get `FanPilot-x.y.dmg` from the [latest release](../../releases/latest),
+open it and drag **FanPilot** to *Applications*.
+
+### First launch
+
+1. **Open it.** macOS will say it can't verify the developer (see
+   [why](#why-macos-warns-on-first-launch)). Go to **System Settings → Privacy & Security** and
+   click **Open Anyway**, near the bottom (Homebrew prints this too). Shortcut to that screen:
+   `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
+
+   ![Privacy & Security: Open Anyway](screenshots/open-anyway-en.png)
+2. **Press "Turn on"** in the panel and allow FanPilot under *Login Items → Allow in the
+   Background* (Touch ID or password, **only once**). FanPilot opens that screen for you and
+   shows a small step-by-step guide beside it, which closes by itself once it's allowed.
+
+Until you turn it on, macOS keeps controlling the fans and FanPilot only shows data.
+
+> [!NOTE]
+> **This warning will go away.** In the future FanPilot will move to an official Apple Developer
+> license, signed and notarized by Apple. Right now the project doesn't have enough support to
+> cover it ([more](#why-macos-warns-on-first-launch)).
+
+![Turn on fan control](screenshots/activate-en.png)
+
 > [!WARNING]
 > **Use at your own risk.** FanPilot changes your Mac's fan speed. It has several safeguards
 > (below), but it has only been tested on the Macs in [Tested on](#tested-on). It is provided
@@ -60,40 +94,6 @@ macOS version, and I'll add it to the table.
 > tested it on many yet. Have an Intel Mac? Install it as usual and tell us how it works with
 > **Report a problem** in the panel or in [Issues](../../issues).
 > FanPilot keeps improving with every version.
-
-## Install
-
-Requirements: **macOS 13 or later** on an **Apple Silicon** Mac, or an Intel Mac (beta).
-
-**With Homebrew (recommended)**
-
-```bash
-brew install --cask NightSpec/tap/fanpilot
-```
-
-**Direct download:** get `FanPilot-x.y.dmg` from the [latest release](../../releases/latest),
-open it and drag **FanPilot** to *Applications*.
-
-### First launch
-
-1. **Open it.** macOS will say it can't verify the developer (see
-   [why](#why-macos-warns-on-first-launch)). Go to **System Settings → Privacy & Security** and
-   click **Open Anyway**, near the bottom (Homebrew prints this too). Shortcut to that screen:
-   `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
-
-   ![Privacy & Security: Open Anyway](screenshots/open-anyway-en.png)
-2. **Press "Turn on"** in the panel and allow FanPilot under *Login Items → Allow in the
-   Background* (Touch ID or password, **only once**). FanPilot opens that screen for you and
-   shows a small step-by-step guide beside it, which closes by itself once it's allowed.
-
-Until you turn it on, macOS keeps controlling the fans and FanPilot only shows data.
-
-> [!NOTE]
-> **This warning will go away.** In the future FanPilot will move to an official Apple Developer
-> license, signed and notarized by Apple. Right now the project doesn't have enough support to
-> cover it ([more](#why-macos-warns-on-first-launch)).
-
-![Turn on fan control](screenshots/activate-en.png)
 
 ## Update
 
