@@ -46,7 +46,7 @@ Mientras no lo actives, macOS sigue controlando los ventiladores y FanPilot solo
 > [!WARNING]
 > **Úsala bajo tu propia responsabilidad.** FanPilot cambia la velocidad de los ventiladores de tu
 > Mac. Tiene varias protecciones (abajo), pero solo se ha probado en los Macs de la tabla
-> [Dónde se ha probado](#dónde-se-ha-probado). Se ofrece **tal cual, sin garantía de ningún tipo**:
+> [Probado en](#probado-en). Se ofrece **tal cual, sin garantía de ningún tipo**:
 > el autor no se hace responsable de daños, pérdidas de datos ni problemas de hardware derivados
 > de su uso. Si no estás seguro, déjala en **Auto**.
 
@@ -73,7 +73,7 @@ FanPilot está pensado para que, si algo va mal, **macOS recupere el control**:
 - La parte que toca los ventiladores es un pequeño servicio del sistema que **solo acepta órdenes
   de FanPilot** y comprueba cada valor por sí mismo.
 
-## Dónde se ha probado
+## Probado en
 
 | Mac | Chip | macOS | Estado |
 |---|---|---|---|
